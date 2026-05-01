@@ -1,5 +1,6 @@
 # 🧠 SQL of Thought
 
+![SQL of Thought](demo_image.png)
 **Natural language → Chain-of-Thought reasoning → DuckDB SQL → Insights**
 
 A local agentic system that uses **Groq LLM** to reason step-by-step before generating SQL queries against open-source datasets loaded into **DuckDB**.
